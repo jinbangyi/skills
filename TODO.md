@@ -1,0 +1,3 @@
+- [ ] 添加策略复盘的 skill
+- [ ] 添加流程以优化 strategy
+- [ ] fix: get required report from api request, 参考 evaluator
